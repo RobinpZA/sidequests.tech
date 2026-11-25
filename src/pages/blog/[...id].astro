@@ -23,11 +23,20 @@ const fmt = (d: Date) => d.toLocaleDateString('en-ZA', { year: 'numeric', month:
       {tags && <ul class="tags">{tags.map((t) => <li>{t}</li>)}</ul>}
     </header>
     <div class="prose"><Content /></div>
+    <footer class="post-foot">
+      <h2>About the author</h2>
+      <p>Robin Pieterse is a Senior Solutions Architect at Turrito, a Microsoft Solution Provider. He represents Turrito professionally and welcomes enquiries about Microsoft products, services and solutions. To get in touch please visit <a href="https://www.turrito.com/">Turrito</a>.</p>
+      <p class="disclaimer"><strong>Disclaimer:</strong> This article is provided for general information only and does not constitute professional advice. While reasonable care is taken to ensure accuracy, neither Robin nor Turrito guarantees the information or accepts liability for any loss, damage or consequences arising from its use or reliance upon it, to the maximum extent permitted by law.</p>
+    </footer>
   </article>
 </Base>
 
 <style>
-  .post-head, .prose { max-width: 68ch; }
+  .post-head, .prose, .post-foot { max-width: 68ch; }
+  .post-foot { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
+  .post-foot h2 { font-family: var(--display); font-weight: 600; font-size: 1.1rem; margin: 0 0 0.5rem; }
+  .post-foot p { margin: 0 0 1rem; }
+  .post-foot .disclaimer { font-size: 0.85rem; color: var(--muted); }
   .meta { font-family: var(--display); font-size: 0.9rem; color: var(--muted); margin: 0 0 0.75rem; }
   h1 {
     font-family: var(--display); font-weight: 800;
